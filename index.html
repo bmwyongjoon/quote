@@ -1653,7 +1653,7 @@ function showPreview(type) {
       pvSection('PRICE INFO', [['차량가격', fmt(d.orig)], ...(d.discount > 0 ? [['할인', '-'+fmt(d.discount)]] : []), ['최종가격', fmt(d.finalPrice)], ['취득세', '(포함)'], ['공채', d.bond > 0 ? fmt(d.bond) : '—'], ['탁송료', delivery], ['기타', misc]]) +
       pvFinSection('FINANCIAL INFO',
         [['금융사', 'BMW FS Korea'], ['계약기간', d.period+'개월'], ['선납금', d.deposit ? fmt(d.deposit) : '0 원'], ['인지대', '지원 50%']],
-        [['상품', productName], ['이자율', d.rate ? (d.rate*100).toFixed(2)+'%' : '—'], ['유예금', d.residual ? fmt(d.residual) : '—'], ['근저당', '135,000원']]
+        [['상품', productName], ['이자율', d.rate ? (d.rate*100).toFixed(2)+'%' : '—'], ['유예금', d.residual ? fmt(d.residual) : '—']]
       ) +
       pvTotal('계약 발생 납입금', d.deposit ? fmt(d.deposit) : '0 원', fmtN(d.monthly)+'원/월') +
       pvNotice(true) +
